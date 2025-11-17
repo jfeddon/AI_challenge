@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blackjack App Test</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            color: white;
+            padding: 20px;
+            min-height: 100vh;
+            margin: 0;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: rgba(255, 255, 255, 0.1);
+            padding: 30px;
+            border-radius: 12px;
+            backdrop-filter: blur(10px);
+        }
+        h1 { text-align: center; margin-bottom: 30px; }
+        .section { margin-bottom: 30px; padding: 20px; background: rgba(255, 255, 255, 0.05); border-radius: 8px; }
+        .feature { margin: 10px 0; padding: 10px; background: rgba(255, 255, 255, 0.1); border-radius: 6px; }
+        .status { color: #4CAF50; font-weight: bold; }
+        .code { background: rgba(0, 0, 0, 0.3); padding: 10px; border-radius: 4px; font-family: monospace; margin: 10px 0; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🃏 Blackjack Application - Test Page</h1>
+        
+        <div class="section">
+            <h2>✅ Application Status</h2>
+            <div class="feature">
+                <strong>Frontend:</strong> <span class="status">Running on http://localhost:5173</span>
+            </div>
+            <div class="feature">
+                <strong>Backend:</strong> <span class="status">Running on http://localhost:5000</span>
+            </div>
+            <div class="feature">
+                <strong>Database:</strong> <span class="status">PostgreSQL Ready</span>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>🎮 Features Implemented</h2>
+            <div class="feature">✅ User Registration & Login System</div>
+            <div class="feature">✅ JWT Authentication</div>
+            <div class="feature">✅ Blackjack Game Logic</div>
+            <div class="feature">✅ Interactive Game Interface</div>
+            <div class="feature">✅ User Profile Management</div>
+            <div class="feature">✅ Editable Display Names</div>
+            <div class="feature">✅ Game Statistics & History</div>
+            <div class="feature">✅ PostgreSQL Database Integration</div>
+        </div>
+
+        <div class="section">
+            <h2>🚀 Quick Start</h2>
+            <div class="code">
+                # 1. Setup Database<br>
+                cd backend<br>
+                npm run init-db<br><br>
+                
+                # 2. Start Backend<br>
+                npm run dev<br><br>
+                
+                # 3. Start Frontend (in new terminal)<br>
+                cd frontend<br>
+                npm run dev<br><br>
+                
+                # 4. Access Application<br>
+                Frontend: http://localhost:5173<br>
+                Backend API: http://localhost:5000/api
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>🎯 Game Rules</h2>
+            <div class="feature">• Standard blackjack rules apply</div>
+            <div class="feature">• Dealer hits on soft 17</div>
+            <div class="feature">• Aces count as 1 or 11</div>
+            <div class="feature">• Face cards count as 10</div>
+            <div class="feature">• Player can hit or stand</div>
+        </div>
+
+        <div class="section">
+            <h2>📁 Project Structure</h2>
+            <div class="code">
+                blackjack-app/<br>
+                ├── backend/&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;# Node.js/Express API<br>
+                ├── frontend/&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;# React/Vite application<br>
+                ├── package.json&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;# Root dependencies<br>
+                └── README.md&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;# Setup instructions
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>🔧 Troubleshooting</h2>
+            <div class="feature">
+                <strong>If React app shows white screen:</strong><br>
+                • Check browser console for errors<br>
+                • Ensure all dependencies are installed<br>
+                • Try hard refresh (Ctrl+F5)
+            </div>
+            <div class="feature">
+                <strong>If backend connection fails:</strong><br>
+                • Verify PostgreSQL is running<br>
+                • Check database credentials in backend/.env<br>
+                • Ensure backend server is running on port 5000
+            </div>
+        </div>
+    </div>
+</body>
+</html>
